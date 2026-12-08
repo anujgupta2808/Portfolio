@@ -27,7 +27,7 @@ export const educationData: EducationItem[] = [
     degree: 'B.Sc IT',
     institution: 'Thakur College of Science and Commerce',
     status: '(Currently Pursuing — Mumbai University)',
-    periodOrScore: '2024 – Present',
+    periodOrScore: '2025 - 2028',
     isCurrent: true,
   },
 
