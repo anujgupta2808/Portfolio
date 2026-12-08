@@ -158,6 +158,8 @@ export const Hero: React.FC = () => {
                   alt="Anuj Gupta Portrait"
                   className="w-full h-full object-cover object-top filter contrast-105 brightness-95 transition-transform duration-700 group-hover:scale-105"
                   loading="eager"
+                  decoding="async"
+                  fetchPriority="high"
                 />
 
                 {/* Subtle dark gradient overlay on bottom & sides for cinematic depth */}

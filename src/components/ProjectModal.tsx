@@ -71,6 +71,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             src={project.thumbnail}
             alt={project.title}
             className="w-full h-full object-cover object-top"
+            decoding="async"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-bg-card via-bg-card/40 to-transparent" />
           <span className="absolute bottom-3 left-4 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-brand-neon text-white shadow-[0_0_10px_#FF1744]">

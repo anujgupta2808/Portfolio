@@ -40,7 +40,7 @@ export const profileData: ProfileData = {
   tagline: "HELLO, I'M",
   shortBio: "I'm a passionate developer exploring web design, software development, and AI-powered ideas. I turn ideas into real, impactful digital solutions.",
   aboutBio: "I'm Anuj Gupta, a passionate and dedicated student pursuing SYBSc IT at Thakur College of Science and Commerce (Mumbai University). I enjoy exploring cutting-edge web technologies, building interactive software solutions, and continuously learning to grow in the tech world.",
-  portraitUrl: getAssetUrl('/images/anuj-portrait.png'),
+  portraitUrl: getAssetUrl('/images/anuj-portrait.jpg'),
   resumeUrl: getAssetUrl('/Resume.pdf?v=20261208'),
   resumeHtmlUrl: getAssetUrl('/Resume.pdf?v=20261208'),
   contact: {
