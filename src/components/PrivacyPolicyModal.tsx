@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ShieldCheck, X, Eye, Mail, Clock, ChevronDown } from 'lucide-react';
+import { ShieldCheck, X, Eye, Mail, Clock } from 'lucide-react';
 import { profileData } from '../data/profile';
 
 interface PrivacyPolicyModalProps {
@@ -11,7 +11,6 @@ interface PrivacyPolicyModalProps {
 export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, onClose }) => {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [scrollPercent, setScrollPercent] = useState(0);
-  const [showScrollHint, setShowScrollHint] = useState(true);
 
   // Lock body scroll and handle Escape key
   useEffect(() => {
@@ -30,7 +29,6 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollTop = 0;
       setScrollPercent(0);
-      setShowScrollHint(true);
     }
 
     return () => {
@@ -45,17 +43,6 @@ export const PrivacyPolicyModal: React.FC<PrivacyPolicyModalProps> = ({ isOpen, 
     const maxScroll = scrollHeight - clientHeight;
     const pct = maxScroll > 0 ? Math.min(100, Math.round((scrollTop / maxScroll) * 100)) : 0;
     setScrollPercent(pct);
-    if (scrollTop > 40) {
-      setShowScrollHint(false);
-    } else {
-      setShowScrollHint(true);
-    }
-  };
-
-  const handleScrollDownPrompt = () => {
-    if (scrollContainerRef.current) {
-      scrollContainerRef.current.scrollBy({ top: 220, behavior: 'smooth' });
-    }
   };
 
   const handleWheel = (e: React.WheelEvent<HTMLDivElement>) => {
